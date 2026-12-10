@@ -3,171 +3,385 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chenkai Xu - Home</title>
+    <title>Chenkai Xu — Shanghai Jiao Tong University</title>
+    <meta name="description" content="Chenkai Xu (徐晨开), Master's student at Shanghai Jiao Tong University (SJTU). Research in streaming video generation, world models, diffusion language models, and efficient multimodal generation.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --primary: #004098;
-            --primary-hover: #003075;
-            --bg-body: #f8f9fa;
-            --text-main: #1a202c;
-            --text-muted: #4a5568;
-            --radius: 16px;
-            --nav-height: 70px;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-body);
-            color: var(--text-main);
-            line-height: 1.6;
-            padding-top: 100px;
-        }
-
-        /* Navbar */
-        .navbar {
-            position: fixed; top: 0; left: 0; width: 100%; height: var(--nav-height);
-            background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(0,0,0,0.06); z-index: 1000;
-            display: flex; justify-content: center; align-items: center;
-        }
-        .nav-links { display: flex; gap: 8px; background: rgba(0,0,0,0.04); padding: 5px; border-radius: 100px; }
-        .nav-item {
-            text-decoration: none; color: var(--text-muted); font-size: 0.95rem; font-weight: 500;
-            padding: 8px 24px; border-radius: 100px; transition: all 0.2s ease;
-        }
-        .nav-item:hover { color: var(--primary); background: rgba(255,255,255,0.8); }
-        .nav-item.active { background-color: #fff; color: var(--primary); font-weight: 600; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-
-        /* Container */
-        .container {
-            max-width: 900px;
-            margin: 0 auto 60px auto;
-            padding: 0 24px;
-        }
-
-        /* Hero Section */
-        .hero { text-align: center; margin-bottom: 60px; }
-
-        .avatar-wrapper {
-            width: 160px; height: 160px; margin: 0 auto 24px;
-            border-radius: 50%; border: 4px solid #fff;
-            box-shadow: 0 12px 24px rgba(0,0,0,0.1);
-            overflow: hidden; background-color: #e2e8f0;
-        }
-        .avatar-wrapper img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-        .hero h1 {
-            font-size: 3rem; font-weight: 800; color: #111; margin-bottom: 8px; letter-spacing: -0.03em;
-        }
-        .hero p {
-            font-size: 1.25rem; color: var(--text-muted); margin-bottom: 24px; font-weight: 400;
-        }
-
-        .social-badges { display: flex; justify-content: center; gap: 16px; }
-        .social-badges a { transition: transform 0.2s; }
-        .social-badges a:hover { transform: translateY(-3px); }
-
-        /* About Card */
-        .card {
-            background: #fff; padding: 45px; border-radius: var(--radius);
-            box-shadow: 0 4px 20px rgba(0,0,0,0.03); border: 1px solid rgba(0,0,0,0.03);
-            transition: transform 0.3s ease;
-        }
-        .card:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0,0,0,0.06); }
-
-        .section-header {
-            font-size: 1.5rem; font-weight: 700; color: #1a202c; margin-bottom: 25px;
-            display: flex; align-items: center;
-        }
-        .section-header::before {
-            content: ''; width: 6px; height: 26px; background: var(--primary);
-            margin-right: 14px; border-radius: 4px;
-        }
-
-        .about-text {
-            font-size: 1.1rem; color: #4a5568; margin-bottom: 30px; line-height: 1.8;
-        }
-
-        .focus-box {
-            background: #f8fafc; border: 1px solid #e2e8f0; padding: 25px; border-radius: 12px;
-        }
-        .focus-title { font-weight: 700; color: var(--primary); margin-bottom: 15px; display: block; font-size: 1.05rem; }
-        
-        .focus-list { list-style: none; }
-        .focus-list li {
-            position: relative; padding-left: 26px; margin-bottom: 10px;
-            color: #4a5568; font-weight: 500; font-size: 1.05rem;
-        }
-        .focus-list li::before {
-            content: "✦"; color: var(--primary); font-weight: bold; font-size: 1.2em;
-            position: absolute; left: 0; top: 1px;
-        }
-
-        footer { text-align: center; margin-top: 80px; color: #a0aec0; font-size: 0.9rem; padding-bottom: 40px; }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
 </head>
 <body>
 
-    <nav class="navbar">
-        <div class="nav-links">
-            <a href="index.html" class="nav-item active">Home</a>
-            <a href="research.html" class="nav-item">Research</a>
-            <a href="personal.html" class="nav-item">Personal</a>
+    <header class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-brand">
+                Chenkai Xu <span class="nav-brand-cn">徐晨开</span>
+            </a>
+            <div class="nav-right">
+                <nav class="nav-links" aria-label="Primary">
+                    <a href="#about" class="nav-link active">About</a>
+                    <a href="#publications" class="nav-link">Publications</a>
+                    <a href="#life" class="nav-link">Beyond</a>
+                </nav>
+                <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle color theme"></button>
+            </div>
         </div>
-    </nav>
+    </header>
 
-    <div class="container">
-        
-        <section class="hero">
-            <div class="avatar-wrapper">
-                <img src="images/avatar.jpg" alt="Chenkai Xu">
+    <main class="container">
+
+        <!-- Hero / Bio -->
+        <section id="about" class="hero">
+            <div class="hero-main">
+                <div class="hero-kicker">Researcher · Shanghai, China</div>
+                <h1 class="hero-name">Chenkai Xu <span class="cn">徐晨开</span></h1>
+                <p class="hero-role">
+                    Master's Student, <a href="https://sjtu-deng-lab.github.io/" target="_blank" rel="noopener">DENG Lab</a> · Shanghai Jiao Tong University (SJTU)
+                </p>
+                <p class="hero-bio">
+                    I am a Master's student at <strong>Shanghai Jiao Tong University</strong>, working on efficient, scalable, and multimodal generative intelligence. My recent work focuses on accelerating autoregressive video synthesis and pushing the parallel-decoding frontier of diffusion language models.
+                </p>
+
+                <div class="focus-panel">
+                    <div class="focus-label">Research Focus</div>
+                    <ol class="focus-list">
+                        <li>
+                            <span class="focus-num">01</span>
+                            <span><strong>Streaming Video Generation &amp; World Models</strong></span>
+                        </li>
+                        <li>
+                            <span class="focus-num">02</span>
+                            <span><strong>Diffusion Models</strong> <span class="focus-desc">— Multimodal Diffusion Models, Diffusion Language Models</span></span>
+                        </li>
+                        <li>
+                            <span class="focus-num">03</span>
+                            <span><strong>Efficient Inference &amp; Multimodal Generation</strong></span>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="hero-links">
+                    <a href="mailto:132435xck@sjtu.edu.cn" class="icon-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                        Email
+                    </a>
+                    <a href="https://scholar.google.com/citations?user=UijP7hIAAAAJ&hl=en" class="icon-link" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        Google Scholar
+                    </a>
+                    <a href="https://github.com/xuchenkai1" class="icon-link" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        GitHub
+                    </a>
+                </div>
             </div>
 
-            <div style="margin-bottom: 16px;">
-                <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&pause=1000&color=4A5568&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Chenkai+Xu;Master%27s+student+%40+SJTU" alt="Typing SVG" />
+            <aside class="hero-portrait">
+                <div class="portrait-frame">
+                    <img src="images/avatar.jpg" alt="Portrait of Chenkai Xu">
+                </div>
+                <div class="portrait-caption">
+                    <span>SJTU · DENG Lab</span>
+                    <span>31.02°N, 121.43°E</span>
+                </div>
+            </aside>
+        </section>
+
+        <!-- News -->
+        <section id="news" class="section">
+            <div class="section-header">
+                <div class="section-title-group">
+                    <span class="section-index">01</span>
+                    <h2 class="section-title">Selected Updates</h2>
+                </div>
+            </div>
+            <ul class="news-list">
+                <li class="news-item">
+                    <span class="news-date">2026 · 11</span>
+                    <div class="news-body">Released <strong>Draft Forcing</strong> — target-guided speculative drafting with an on-policy learned verifier for streaming autoregressive video generation (<a href="https://sjtu-deng-lab.github.io/Draft-Forcing/" target="_blank" rel="noopener">project page</a>).</div>
+                </li>
+                <li class="news-item">
+                    <span class="news-date">2026 · 08</span>
+                    <div class="news-body">Two papers accepted to <strong>EMNLP 2026</strong>: <strong>CForce</strong> and <strong>Multi-Block Diffusion Language Models</strong> <span class="news-tag">Oral</span>.</div>
+                </li>
+                <li class="news-item">
+                    <span class="news-date">2026 · 07</span>
+                    <div class="news-body">Released <strong>LLaDA2.2</strong> with Inclusion AI — enabling agentic diffusion language models via Levenshtein editing.</div>
+                </li>
+                <li class="news-item">
+                    <span class="news-date">2026 · 04</span>
+                    <div class="news-body"><strong>UniCMs</strong> accepted to <strong>ACL 2026</strong>.</div>
+                </li>
+                <li class="news-item">
+                    <span class="news-date">2026 · 01</span>
+                    <div class="news-body"><strong>Discrete Diffusion Forcing (D2F)</strong> accepted to <strong>ICLR 2026</strong>.</div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Publications -->
+        <section id="publications" class="section">
+            <div class="section-header">
+                <div class="section-title-group">
+                    <span class="section-index">02</span>
+                    <h2 class="section-title">Selected Publications</h2>
+                </div>
+                <div class="pub-filters" role="group" aria-label="Filter publications">
+                    <button class="filter-btn active" type="button" data-filter="all">All</button>
+                    <button class="filter-btn" type="button" data-filter="video">Video &amp; World Models</button>
+                    <button class="filter-btn" type="button" data-filter="dllm">Diffusion LLMs</button>
+                    <button class="filter-btn" type="button" data-filter="multimodal">Multimodal</button>
+                </div>
             </div>
 
-            <h1>Chenkai Xu</h1>
-            <p>Master's student at Shanghai Jiao Tong University (SJTU)</p>
+            <div class="pub-list">
 
-            <div class="social-badges">
-                <a href="mailto:132435xck@sjtu.edu.cn">
-                    <img src="https://img.shields.io/badge/Email-SJTU-0072c6?style=flat&logo=gmail&logoColor=white" alt="Email" />
-                </a>
-                <a href="https://scholar.google.com/citations?user=UijP7hIAAAAJ&hl=en">
-                    <img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=google-scholar&logoColor=white" alt="Google Scholar" />
-                </a>
+                <!-- 1. Draft Forcing -->
+                <article class="pub-item" data-tags="video">
+                    <div class="pub-thumb">
+                        <img src="images/paper-draftforcing.png" alt="Draft Forcing Method Overview">
+                    </div>
+                    <div class="pub-body">
+                        <div class="pub-top-meta">
+                            <span class="venue-pill preprint">Preprint 2026</span>
+                            <span class="arxiv-code">arXiv:2611.30328</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://arxiv.org/abs/2611.30328" target="_blank" rel="noopener">
+                                Draft Forcing: Target-guided Speculative Drafting and Learned Verifier for Autoregressive Video Generation
+                            </a>
+                        </h3>
+                        <div class="pub-authors">
+                            <strong>Chenkai Xu*</strong>, Yuji Ren*, Z Liu, Y Jin, Y Shen, X Wang, Y Chen, K Luo, S Qian, L Gong, T Ge, Z Deng
+                        </div>
+                        <div class="pub-note">* Equal contribution.</div>
+                        <div class="pub-actions">
+                            <a href="https://arxiv.org/abs/2611.30328" class="pub-btn primary" target="_blank" rel="noopener">Paper ↗</a>
+                            <a href="https://github.com/SJTU-DENG-Lab/DraftForcing" class="pub-btn" target="_blank" rel="noopener">Code ↗</a>
+                            <a href="https://sjtu-deng-lab.github.io/Draft-Forcing/" class="pub-btn" target="_blank" rel="noopener">Blog ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. LLaDA2.2 -->
+                <article class="pub-item" data-tags="dllm">
+                    <div class="pub-thumb">
+                        <img src="images/paper-llada22.png" alt="LLaDA2.2 Method Overview">
+                    </div>
+                    <div class="pub-body">
+                        <div class="pub-top-meta">
+                            <span class="venue-pill">Tech Report 2026</span>
+                            <span class="arxiv-code">Inclusion AI</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf" target="_blank" rel="noopener">
+                                LLaDA2.2: Enabling Agentic Diffusion Language Models via Levenshtein Editing
+                            </a>
+                        </h3>
+                        <div class="pub-authors">
+                            T Bie, J Cai, M Cao, …, <strong>Chenkai Xu</strong>, …, Y Zhuang
+                        </div>
+                        <div class="pub-note">Authors listed alphabetically.</div>
+                        <div class="pub-actions">
+                            <a href="https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf" class="pub-btn primary" target="_blank" rel="noopener">Paper ↗</a>
+                            <a href="https://github.com/inclusionAI/LLaDA2.X" class="pub-btn" target="_blank" rel="noopener">Code ↗</a>
+                            <a href="https://huggingface.co/inclusionAI/LLaDA2.2-flash" class="pub-btn" target="_blank" rel="noopener">Weights ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. CForce -->
+                <article class="pub-item" data-tags="dllm">
+                    <div class="pub-thumb">
+                        <img src="images/paper-cforce.png" alt="CForce Method Overview">
+                    </div>
+                    <div class="pub-body">
+                        <div class="pub-top-meta">
+                            <span class="venue-pill">EMNLP 2026</span>
+                            <span class="arxiv-code">arXiv:2608.13925</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://arxiv.org/abs/2608.13925" target="_blank" rel="noopener">
+                                CForce: Boosting Parallel Decoding for dLLMs via Consistency Forcing
+                            </a>
+                        </h3>
+                        <div class="pub-authors">
+                            Yuji Ren*, <strong>Chenkai Xu*</strong>, Z Gong, J Li, Z Deng
+                        </div>
+                        <div class="pub-note">* Equal contribution.</div>
+                        <div class="pub-actions">
+                            <a href="https://arxiv.org/abs/2608.13925" class="pub-btn primary" target="_blank" rel="noopener">Paper ↗</a>
+                            <a href="https://github.com/inclusionAI/dFactory" class="pub-btn" target="_blank" rel="noopener">Code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. LoPA -->
+                <article class="pub-item" data-tags="dllm">
+                    <div class="pub-thumb">
+                        <img src="images/paper-lopa.jpg" alt="LoPA Method Diagram">
+                    </div>
+                    <div class="pub-body">
+                        <div class="pub-top-meta">
+                            <span class="venue-pill preprint">Preprint 2025</span>
+                            <span class="arxiv-code">arXiv:2512.16229</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://arxiv.org/abs/2512.16229" target="_blank" rel="noopener">
+                                LoPA: Scaling dLLM Inference via Lookahead Parallel Decoding
+                            </a>
+                        </h3>
+                        <div class="pub-authors">
+                            <strong>Chenkai Xu*</strong>, Y Jin*, J Li, Y Tu, G Long, D Tu, M Song, H Si, T Hou, J Yan, Z Deng
+                        </div>
+                        <div class="pub-note">* Equal contribution.</div>
+                        <div class="pub-actions">
+                            <a href="https://arxiv.org/abs/2512.16229" class="pub-btn primary" target="_blank" rel="noopener">Paper ↗</a>
+                            <a href="https://github.com/SJTU-DENG-Lab/LoPA" class="pub-btn" target="_blank" rel="noopener">Code ↗</a>
+                            <a href="https://sjtu-deng-lab.github.io/blogs/lopa/" class="pub-btn" target="_blank" rel="noopener">Blog ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. D2F -->
+                <article class="pub-item" data-tags="dllm">
+                    <div class="pub-thumb">
+                        <img src="images/paper-diff.jpg" alt="Discrete Diffusion Forcing Method Diagram">
+                    </div>
+                    <div class="pub-body">
+                        <div class="pub-top-meta">
+                            <span class="venue-pill">ICLR 2026</span>
+                            <span class="arxiv-code">arXiv:2508.09192</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://arxiv.org/abs/2508.09192" target="_blank" rel="noopener">
+                                Diffusion LLMs Can Do Faster-Than-AR Inference via Discrete Diffusion Forcing
+                            </a>
+                        </h3>
+                        <div class="pub-authors">
+                            X Wang*, <strong>Chenkai Xu*</strong>, Y Jin, J Jin, H Zhang, Z Deng
+                        </div>
+                        <div class="pub-note">* Equal contribution.</div>
+                        <div class="pub-actions">
+                            <a href="https://arxiv.org/abs/2508.09192" class="pub-btn primary" target="_blank" rel="noopener">Paper ↗</a>
+                            <a href="https://github.com/SJTU-DENG-Lab/Discrete-Diffusion-Forcing" class="pub-btn" target="_blank" rel="noopener">Code ↗</a>
+                            <a href="https://sjtu-deng-lab.github.io/Discrete-Diffusion-Forcing/" class="pub-btn" target="_blank" rel="noopener">Blog ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. UniCMs -->
+                <article class="pub-item" data-tags="multimodal">
+                    <div class="pub-thumb">
+                        <img src="images/paper-unicm.jpg" alt="UniCMs Method Diagram">
+                    </div>
+                    <div class="pub-body">
+                        <div class="pub-top-meta">
+                            <span class="venue-pill">ACL 2026</span>
+                            <span class="arxiv-code">arXiv:2502.05415</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://arxiv.org/abs/2502.05415" target="_blank" rel="noopener">
+                                UniCMs: A Unified Consistency Model For Efficient Multimodal Generation and Understanding
+                            </a>
+                        </h3>
+                        <div class="pub-authors">
+                            <strong>Chenkai Xu*</strong>, X Wang*, Z Liao, Y Li, T Hou, Z Deng
+                        </div>
+                        <div class="pub-note">* Equal contribution.</div>
+                        <div class="pub-actions">
+                            <a href="https://arxiv.org/abs/2502.05415" class="pub-btn primary" target="_blank" rel="noopener">Paper ↗</a>
+                            <a href="https://github.com/SJTU-DENG-Lab/UniCMs" class="pub-btn" target="_blank" rel="noopener">Code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. MBD-LMs -->
+                <article class="pub-item" data-tags="dllm">
+                    <div class="pub-thumb">
+                        <img src="images/paper-mbdlm.svg" alt="Multi-Block Diffusion Language Models">
+                    </div>
+                    <div class="pub-body">
+                        <div class="pub-top-meta">
+                            <span class="venue-pill oral">EMNLP 2026 Oral</span>
+                            <span class="arxiv-code">arXiv:2606.29215v1</span>
+                        </div>
+                        <h3 class="pub-title">
+                            <a href="https://arxiv.org/abs/2606.29215v1" target="_blank" rel="noopener">
+                                Multi-Block Diffusion Language Models
+                            </a>
+                        </h3>
+                        <div class="pub-authors">
+                            Y Jin, J Xu, Y Liu, <strong>Chenkai Xu</strong>, Y Tu, J Li, D Tu, X Yan, K Yu, P Liu, Z Deng
+                        </div>
+                        <div class="pub-actions">
+                            <a href="https://arxiv.org/abs/2606.29215v1" class="pub-btn primary" target="_blank" rel="noopener">Paper ↗</a>
+                            <a href="https://github.com/SJTU-DENG-Lab/mbd-lms" class="pub-btn" target="_blank" rel="noopener">Code ↗</a>
+                            <a href="https://zhuanlan.zhihu.com/p/2055396207791453134" class="pub-btn" target="_blank" rel="noopener">Blog ↗</a>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </section>
 
-        <div class="card">
-            <div class="section-header">About Me</div>
-            <p class="about-text">
-                I am a Master's student at <strong>Shanghai Jiao Tong University (SJTU)</strong>. My research interests lie at the intersection of <strong>Artificial Intelligence</strong>, focusing on building efficient, scalable, and multimodal intelligent systems.
-            </p>
-            
-            <div class="focus-box">
-                <span class="focus-title">Research Focus</span>
-                <ul class="focus-list">
-                    <li>Streaming Video Generation & World Models</li>
-                    <li>Diffusion Models (Multimodal Diffusion Models, Diffusion Language Models)</li>
-                    <li>Efficient Inference & Multimodal Generation</li>
-                </ul>
+        <!-- Beyond Research -->
+        <section id="life" class="section">
+            <div class="section-header">
+                <div class="section-title-group">
+                    <span class="section-index">03</span>
+                    <h2 class="section-title">Beyond Research</h2>
+                </div>
+                <span class="section-sub">Discipline in movement, rhythm in ensemble</span>
+            </div>
+
+            <div class="life-grid">
+                <article class="life-card">
+                    <div class="life-photo martial">
+                        <img src="images/martial-arts.jpg" alt="1st Place Medal at 2025 Shanghai International Wushu Expo">
+                    </div>
+                    <div>
+                        <div class="life-kicker">Traditional Martial Arts</div>
+                        <h3 class="life-title">Shanghai Lu Style Xin Yi Liu He Quan</h3>
+                        <p class="life-text">
+                            Inheritor of <strong>Shanghai Lu Style Xin Yi Liu He Quan</strong>. Awarded <strong>1st Place</strong> in Xin Yi Liu He Weapons at the <em>12th Shanghai International Wushu Expo (2025)</em>.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="life-card">
+                    <div class="life-photo band">
+                        <img src="images/band.jpg" alt="Unicorn Rabbit Band live performance at SJTU">
+                    </div>
+                    <div>
+                        <div class="life-kicker">Music &amp; Ensemble</div>
+                        <h3 class="life-title">Unicorn Rabbit Band</h3>
+                        <p class="life-text">
+                            Keyboardist of the <strong>Unicorn Rabbit Band</strong> at Shanghai Jiao Tong University, performing live indie and rock sets across campus music festivals.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Chenkai Xu · Shanghai Jiao Tong University</span>
+            <div class="footer-links">
+                <a href="mailto:132435xck@sjtu.edu.cn">Email</a>
+                <a href="https://scholar.google.com/citations?user=UijP7hIAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
+                <a href="research.html">Publications</a>
+                <a href="personal.html">Beyond</a>
             </div>
         </div>
+    </footer>
 
-        <footer>
-            &copy; 2026 Chenkai Xu.
-        </footer>
-
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure preview">
+        <img src="" alt="">
     </div>
 
 </body>
